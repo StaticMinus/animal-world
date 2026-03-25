@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🦁 Animal World - Discover Amazing Creatures</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-paw"></i> Animal World
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#animals" class="nav-link">Animals</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Animal World 🌍</h1>
+            <p>Discover the beauty and wonder of creatures from around the globe</p>
+            <a href="#animals" class="cta-btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <h2>Animal Categories</h2>
+        <div class="category-grid">
+            <div class="category-card" onclick="filterAnimals('all')">
+                <i class="fas fa-globe"></i>
+                <h3>All Animals</h3>
+            </div>
+            <div class="category-card" onclick="filterAnimals('wild')">
+                <i class="fas fa-tree"></i>
+                <h3>Wild Animals</h3>
+            </div>
+            <div class="category-card" onclick="filterAnimals('exotic')">
+                <i class="fas fa-spa"></i>
+                <h3>Exotic Pets</h3>
+            </div>
+            <div class="category-card" onclick="filterAnimals('marine')">
+                <i class="fas fa-water"></i>
+                <h3>Marine Life</h3>
+            </div>
+            <div class="category-card" onclick="filterAnimals('birds')">
+                <i class="fas fa-feather"></i>
+                <h3>Birds</h3>
+            </div>
+            <div class="category-card" onclick="filterAnimals('reptiles')">
+                <i class="fas fa-fan"></i>
+                <h3>Reptiles</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animals Section -->
+    <section id="animals" class="animals">
+        <h2>Featured Animals</h2>
+        <div class="animals-grid">
+            <!-- Lion -->
+            <div class="animal-card" data-category="wild">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Lion">
+                </div>
+                <div class="animal-info">
+                    <h3>Lion</h3>
+                    <p class="category-tag" style="background: #FF6B6B;">Wild</p>
+                    <p>The king of the jungle, lions are majestic predators known for their magnificent manes and social structure.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Lions can sleep up to 20 hours a day!</span>
+                </div>
+            </div>
+
+            <!-- Elephant -->
+            <div class="animal-card" data-category="wild">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1564760055-a32fb4d9c1e4?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Elephant">
+                </div>
+                <div class="animal-info">
+                    <h3>Elephant</h3>
+                    <p class="category-tag" style="background: #4ECDC4;">Wild</p>
+                    <p>The largest land animals, elephants are highly intelligent and known for their strong social bonds.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Elephants have incredible memory and can recognize themselves in mirrors!</span>
+                </div>
+            </div>
+
+            <!-- Dolphin -->
+            <div class="animal-card" data-category="marine">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Dolphin">
+                </div>
+                <div class="animal-info">
+                    <h3>Dolphin</h3>
+                    <p class="category-tag" style="background: #45B7D1;">Marine</p>
+                    <p>Highly intelligent marine mammals, dolphins are known for their playful behavior and complex communication.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Dolphins sleep with one eye open!</span>
+                </div>
+            </div>
+
+            <!-- Peacock -->
+            <div class="animal-card" data-category="birds">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1444464666175-1642a9b79ff0?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Peacock">
+                </div>
+                <div class="animal-info">
+                    <h3>Peacock</h3>
+                    <p class="category-tag" style="background: #96CEB4;">Birds</p>
+                    <p>Known for their stunning, iridescent plumage, peacocks are among the most beautiful birds on Earth.</p>
+                    <span class="fun-fact">🎯 Fun Fact: A peacock's tail has over 200 feathers!</span>
+                </div>
+            </div>
+
+            <!-- Python -->
+            <div class="animal-card" data-category="reptiles">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1604373466882-730ee0142656?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Python">
+                </div>
+                <div class="animal-info">
+                    <h3>Python</h3>
+                    <p class="category-tag" style="background: #FFEAA7;">Reptiles</p>
+                    <p>Large, non-venomous snakes, pythons are often kept as pets and are fascinating reptiles.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Pythons can eat an entire deer and take months to digest it!</span>
+                </div>
+            </div>
+
+            <!-- Red Panda -->
+            <div class="animal-card" data-category="exotic">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1537236398183-a19d3ef97e1b?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Red Panda">
+                </div>
+                <div class="animal-info">
+                    <h3>Red Panda</h3>
+                    <p class="category-tag" style="background: #FF8C42;">Exotic</p>
+                    <p>Adorable bamboo-eating mammals, red pandas are endangered and native to mountain forests.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Red pandas use their bushy tails as blankets in winter!</span>
+                </div>
+            </div>
+
+            <!-- Tiger -->
+            <div class="animal-card" data-category="wild">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1612536315141-c1d9f6ab8d7c?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Tiger">
+                </div>
+                <div class="animal-info">
+                    <h3>Tiger</h3>
+                    <p class="category-tag" style="background: #FF6B6B;">Wild</p>
+                    <p>Majestic big cats with distinctive stripes, tigers are solitary hunters and endangered species.</p>
+                    <span class="fun-fact">🎯 Fun Fact: No two tiger stripes are exactly alike, like fingerprints!</span>
+                </div>
+            </div>
+
+            <!-- Penguin -->
+            <div class="animal-card" data-category="birds">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1551632634-6de0a82e6c5f?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Penguin">
+                </div>
+                <div class="animal-info">
+                    <h3>Penguin</h3>
+                    <p class="category-tag" style="background: #96CEB4;">Birds</p>
+                    <p>Flightless birds from the Southern Hemisphere, penguins are excellent swimmers and highly social.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Penguins can swim up to 22 mph underwater!</span>
+                </div>
+            </div>
+
+            <!-- Sea Turtle -->
+            <div class="animal-card" data-category="marine">
+                <div class="animal-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&w=500&h=500&fit=crop" alt="Sea Turtle">
+                </div>
+                <div class="animal-info">
+                    <h3>Sea Turtle</h3>
+                    <p class="category-tag" style="background: #45B7D1;">Marine</p>
+                    <p>Ancient marine reptiles, sea turtles migrate thousands of miles and are vital ocean ecosystems.</p>
+                    <span class="fun-fact">🎯 Fun Fact: Sea turtles have been on Earth for over 100 million years!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-content">
+            <p>Love animals? Have questions or feedback? We'd love to hear from you!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Animal World. All rights reserved. | Celebrating the beauty of nature 🌿</p>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

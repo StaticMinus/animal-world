@@ -1,0 +1,17 @@
+{
+  "name": "animal-world",
+  "version": "1.0.0",
+  "description": "A colorful and beautiful website showcasing amazing animals from around the world",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Animal World built successfully'"
+  },
+  "keywords": [
+    "animals",
+    "wildlife",
+    "education",
+    "beautiful-design"
+  ],
+  "author": "Animal Lover",
+  "license": "MIT"
+}
